@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  background: black;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.card {
+  text-align: center;
+}
+
+/* City */
+.city {
+  font-size: 20px;
+  margin-bottom: 10px;
+  opacity: 0.8;
+}
+
+/* Temperature */
+.temp {
+  font-size: 48px;
+  margin-top: 10px;
+}
+
+/* Emoji Animation */
+.icon {
+  font-size: 90px;
+  animation: float 2.5s ease-in-out infinite;
+}
+
+/* Floating Animation */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* Message (loading/error) */
+.message {
+  font-size: 18px;
+  opacity: 0.7;
+}
